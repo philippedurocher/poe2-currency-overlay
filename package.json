@@ -1,6 +1,6 @@
 {
   "name": "poe2-price-overlay",
-  "version": "3.0.7",
+  "version": "3.0.8",
   "description": "Hotkey-toggled currency price overlay for Path of Exile 2 - live rates, arbitrage signals, 7d trends",
   "main": "main.js",
   "scripts": {
@@ -18,8 +18,8 @@
     "test:reprice": "node dev/test-reprice-rules.js"
   },
   "build": {
-    "appId": "com.poe2vibetools.overlay",
-    "productName": "POE2 Currency Overlay",
+    "appId": "com.philippedurocher.poe2currencyoverlay",
+    "productName": "POE2 Currency Overlay Custom",
     "directories": {
       "output": "dist"
     },
@@ -51,19 +51,13 @@
         "--ozone-platform=x11"
       ]
     },
-    "publish": [
-      {
-        "provider": "github",
-        "owner": "POE2-VibeTools",
-        "repo": "poe2-currency-overlay"
-      }
-    ],
+    "publish": [],
     "nsis": {
       "oneClick": true,
       "perMachine": false,
       "deleteAppDataOnUninstall": false,
       "runAfterFinish": true,
-      "artifactName": "POE2-Currency-Overlay-Setup.exe",
+      "artifactName": "POE2-Currency-Overlay-Custom-Setup.exe",
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
     },
