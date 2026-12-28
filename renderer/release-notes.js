@@ -6,6 +6,15 @@
 // each cut; the popup and the history viewer both read from here automatically.
 window.RELEASE_NOTES = [
   {
+    version: '3.1.1',
+    date: '2026-12-28',
+    notes: [
+      "Net Worth: stack counts now read correctly at 4K (8 Chaos was reading as 81).",
+      "Net Worth: stash tabs coloured white (like Delirium) are found again.",
+      "Net Worth: the Runes tab follows the 1.0 layout. Vision Runes are gone, Lesser Charging Rune is new.",
+    ],
+  },
+  {
     version: '3.1.0',
     date: '2026-12-28',
     notes: [
