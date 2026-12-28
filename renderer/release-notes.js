@@ -6,6 +6,14 @@
 // each cut; the popup and the history viewer both read from here automatically.
 window.RELEASE_NOTES = [
   {
+    version: '3.1.0',
+    date: '2026-12-28',
+    notes: [
+      "Runeshape: open the combinations panel and press F8 to scan rewards and see Poe2Scout unit prices and quantity-adjusted values.",
+      "OCR runs locally. Check the results against the game, as recognition and pricing can be incomplete.",
+    ],
+  },
+  {
     version: '3.0.8',
     date: '2026-12-28',
     notes: [
@@ -159,7 +167,7 @@ window.RELEASE_NOTES = [
     notes: [
       "New Theme - Industry. Enjoy.",
       "Currency:",
-      "Arb values under 3% were unreadable (1.81:1 → 4.78:1)",
+      "Arb values under 3% were unreadable (1.81:1 Ã¢â€ â€™ 4.78:1)",
       "Fixed an issue where clicking into a Fix Rate input would unpin the tooltip",
       "Price Check:",
       "Parser was English-only since 2.6.0. Non-English users parsed items against the wrong dictionary. My bad.",
@@ -265,7 +273,7 @@ window.RELEASE_NOTES = [
     version: '2.6.5',
     date: '2026-08-07',
     notes: [
-      "\"Manual typed search on a currency type item doesn’t show any price. it doesn’t bring you to the same screen as ctrl+f on the currency\" - Fixed",
+      "\"Manual typed search on a currency type item doesnÃ¢â‚¬â„¢t show any price. it doesnÃ¢â‚¬â„¢t bring you to the same screen as ctrl+f on the currency\" - Fixed",
     ],
   },
   {
@@ -274,7 +282,7 @@ window.RELEASE_NOTES = [
     title: "Corrections",
     notes: [
       "I corrected my previous patch notes",
-      "The \"calibration\" button was a lie. Its automatic so it shouldn’t exist unless auto calibration fails. So that’s how it works now. Probably...",
+      "The \"calibration\" button was a lie. Its automatic so it shouldnÃ¢â‚¬â„¢t exist unless auto calibration fails. So thatÃ¢â‚¬â„¢s how it works now. Probably...",
     ],
   },
   {
@@ -283,9 +291,9 @@ window.RELEASE_NOTES = [
     title: "Net Worth calibrates itself",
     notes: [
       "Net Worth:",
-      "Calibration is automatic. Let me know if it doesn’t work.",
+      "Calibration is automatic. Let me know if it doesnÃ¢â‚¬â„¢t work.",
       "User-submitted stash tab screenshots have improved the reader. I still need more data especially at ultra-wide, and ultra-ultra-ultra-ultra-ultra wide some of you wackos run at.",
-      "If net-worth calc doesn’t work well for you still, submit using the in-tab button. Next patch, it should work for you.",
+      "If net-worth calc doesnÃ¢â‚¬â„¢t work well for you still, submit using the in-tab button. Next patch, it should work for you.",
       "Amber rows in Net Worth means known to have errors. Double check them.",
       "Price Check:",
       "Fixed a bug with negative mods. Thanks to the user who submitted the Atziri Step report.",
@@ -325,10 +333,10 @@ window.RELEASE_NOTES = [
   {
     version: '2.6.0',
     date: '2026-07-29',
-    title: 'Русский · Português · Deutsch · Français · Español',
+    title: 'ÃÂ Ã‘Æ’Ã‘ÂÃ‘ÂÃÂºÃÂ¸ÃÂ¹ Ã‚Â· PortuguÃƒÂªs Ã‚Â· Deutsch Ã‚Â· FranÃƒÂ§ais Ã‚Â· EspaÃƒÂ±ol',
     notes: [
       'The app now runs in Russian, Brazilian Portuguese, German, French or Spanish, and price checks items copied from those clients.',
-      'Settings → App → Language. One setting covers the app and the item reader.',
+      'Settings Ã¢â€ â€™ App Ã¢â€ â€™ Language. One setting covers the app and the item reader.',
       'Currency and item names come from the game\'s own text, so they match what your stash says.',
     ],
   },
@@ -417,7 +425,7 @@ window.RELEASE_NOTES = [
     title: 'Tutorial covers the new tabs',
     notes: [
       'The tutorial now spotlights Net Worth, Regex and Grand Expedition, offered right after the Price Check + Desecrate run',
-      'Each of them has its own Replay chip in Settings → Help & About, so you can revisit one tab instead of the whole tour',
+      'Each of them has its own Replay chip in Settings Ã¢â€ â€™ Help & About, so you can revisit one tab instead of the whole tour',
       'Regex and Grand Expedition spotlight a demo build and a demo roster, so you see a real pattern and a real verdict instead of empty boxes. Your own picks come back when the tour ends',
       'Command Hotkeys got a mention in the tutorial\'s Settings step',
     ],
@@ -428,9 +436,9 @@ window.RELEASE_NOTES = [
     title: 'Regex, Grand Expedition, Command Hotkeys + tab management',
     notes: [
       'Regex tab - waystone/tablet builder (real roll ranges, thresholds, exclusions), tablet subtype filter, seed-from-copied-item, saved regex buckets with 1-click copy, custom hand-written regexes',
-      'Command Hotkeys (Settings → Hotkeys) - safe chat commands on a keypress, 17-command list + custom /command with args, only fires with the game focused',
+      'Command Hotkeys (Settings Ã¢â€ â€™ Hotkeys) - safe chat commands on a keypress, 17-command list + custom /command with args, only fires with the game focused',
       'Grand Expedition tab - rumor picker (type-to-pick + click), Aldur SPEND/SAVE verdict with normalized community scores (3-expedition minimum), logbook summary, copy-paste map-note tag that rebuilds the roster, prep guide with in-game tablet/waystone windows + trade links, rune chain tracker, run history',
-      'Tab management - drag-to-reorder, ✕ to hide (Desecrate/Net Worth/Regex/Grand Expedition; Currency + Price Check permanent), visibility toggles in Settings incl. new Net Worth toggle',
+      'Tab management - drag-to-reorder, Ã¢Å“â€¢ to hide (Desecrate/Net Worth/Regex/Grand Expedition; Currency + Price Check permanent), visibility toggles in Settings incl. new Net Worth toggle',
       'Small stuff: Net Worth TOTAL icons sized up with icon mode; wording fixes ("currency tabs")',
     ],
   },
