@@ -10,6 +10,7 @@ window.RELEASE_NOTES = [
     date: '2026-12-28',
     notes: [
       "Price Check: fixed missing item artwork for newer item bases.",
+      "English fallback lookups for missing item bases and unique names, based on Willwwest's work.",
     ],
   },
   {
